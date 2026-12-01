@@ -1,0 +1,12 @@
+﻿# Dữ liệu lớn
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# Môi trường ảo & Cache Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
