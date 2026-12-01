@@ -1,10 +1,3 @@
-**Đúng rồi!** Viết `README.md` và cập nhật `requirements.txt` trên nhánh `main` ngay bây giờ là bước chốt hạ hoàn hảo trước khi 2 bạn kia clone code về làm. Điều này giúp cả nhóm thống nhất kiến trúc, quy tắc chia nhánh và lệnh cài đặt môi trường ngay từ giây phút đầu tiên.
-
-Dưới đây là nội dung chuẩn chỉnh cho 2 file này, bạn chỉ cần copy và dán vào là xong.
-
-### 1. Nội dung file `README.md`
-
-```markdown
 # 📍 Smart DOOH & Location-Based Ad Telemetry Pipeline
 
 Hệ thống kiểm toán và tối ưu hóa chi phí truyền thông ngoài trời kỹ thuật số (Digital Out-of-Home - DOOH) theo thời gian thực dựa trên dữ liệu di chuyển đô thị, điều kiện thời tiết và mô hình định giá động (**Dynamic CPM**).
